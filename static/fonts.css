@@ -1,0 +1,4 @@
+/* fonts are served from this folder (SIL Open Font License) */
+@font-face { font-family: "Pixelify Sans"; font-weight: 400 700; font-display: swap; src: url(fonts/pixelify-sans-cyrillic-wght-normal.woff2) format("woff2"); unicode-range: U+20, U+A0, U+301, U+401-405, U+407-40C, U+40E-41D, U+420-44F, U+451-45C, U+45E-45F, U+490-491, U+2116; }
+@font-face { font-family: "Pixelify Sans"; font-weight: 400 700; font-display: swap; src: url(fonts/pixelify-sans-latin-wght-normal.woff2) format("woff2"); unicode-range: U+20-2F, U+3A-7E, U+A0-A5, U+A7-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212, U+2215; }
+@font-face { font-family: "VT323"; font-weight: 400; font-display: swap; src: url(fonts/vt323-latin-400-normal.woff2) format("woff2"); unicode-range: U+30-39; size-adjust: 128%; }

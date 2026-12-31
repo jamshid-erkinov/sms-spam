@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMS spam filter</title>
+<meta name="theme-color" content="#2b3a67">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><h1 data-t="head"></h1><nav><button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="uz">UZ</button></nav></header>
+  <section class="phone">
+    <div class="screen" id="screen" aria-live="polite">
+      <p class="status"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="folder"></span><span aria-hidden="true">✉</span></p>
+      <p id="text"></p>
+      <p id="answer"></p>
+    </div>
+    <div class="keys"><button type="button" id="own" data-t="own"></button><button type="button" id="next" data-t="next"></button></div>
+    <form id="form" hidden><textarea name="text" rows="4" maxlength="1000" spellcheck="false" data-aria="write"></textarea><button data-t="check"></button></form>
+  </section>
+  <p class="truth" id="truth"></p>
+  <footer><p data-t="line"></p><button id="more" data-t="more"></button></footer>
+</main>
+<dialog id="details"><div>
+  <button class="x" data-close data-aria="close">×</button>
+  <h2 data-t="more"></h2><div id="notes"></div>
+  <p class="by">Jamshid Erkinov · <a href="https://jamshidbek-ml.work/">jamshidbek-ml.work</a></p>
+</div></dialog>
+<script src="text.js"></script><script src="i18n.js"></script><script src="app.js"></script>
+</body>
+</html>
